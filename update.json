@@ -1,6 +1,9 @@
 {
-  "version": "1.1.6",
-  "downloadUrl": "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v1.1.6/ZedsDeadLauncher-update-1.1.6.zip",
-  "sha256": "9D5E2091C04126A66DAB745F031D46BF58672A7F84F0BE496CD46938E069FE4D",
-  "releaseNotes": "Correction encodage Windows PowerShell et mises a jour automatiques des mods GitHub."
+    "version":  "2.0.0",
+    "downloadUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.0/ZedsDeadLauncher-2.0.0-app.zip",
+    "sha256":  "999D78594AD6F0AC106C9C7CE934AE2F6C0DAC8120DAA01636F0403ADF09C5FB",
+    "exeUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.0/ZedsDeadLauncher-2.0.0.exe",
+    "exeSha256":  "9B481C467E09C000D7C78E766D685364CD5D91AD6713EBFF0D8ED7B082FB6C7C",
+    "notes":  "Launcher 2.0 : les PAK clients se mettent a jour tout seuls depuis GitHub.",
+    "published":  "2026-12-03T17:44:58Z"
 }
