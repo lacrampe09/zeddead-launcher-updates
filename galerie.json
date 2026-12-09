@@ -1,0 +1,381 @@
+{
+    "format":  1,
+    "version":  "2026.12.09-1513",
+    "published":  "2026-12-09T14:13:49Z",
+    "categories":  [
+                       "AMMO",
+                       "ARMES LEGERES",
+                       "HÉLICOS",
+                       "MISC",
+                       "TANKS",
+                       "VEHICULES LEGERS"
+                   ],
+    "items":  [
+                  {
+                      "category":  "AMMO",
+                      "title":  "20MM - 2A42 ROUNDS",
+                      "name":  "ammo--20mm-2a42-rounds.jpg",
+                      "size":  36277,
+                      "sha256":  "509A94E19A5E7BF42BDF162DD2DED2D28B09157970EBB8E19BAFBF16825EABB9",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/ammo--20mm-2a42-rounds.jpg"
+                  },
+                  {
+                      "category":  "AMMO",
+                      "title":  "20MM X 138 AP ROUNDS",
+                      "name":  "ammo--20mm-x-138-ap-rounds.jpg",
+                      "size":  65727,
+                      "sha256":  "DBA2449F9E5565355E307590355D389C990084C3030C08633C77DC03C017CF61",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/ammo--20mm-x-138-ap-rounds.jpg"
+                  },
+                  {
+                      "category":  "AMMO",
+                      "title":  "S13 ROCKET",
+                      "name":  "ammo--s13-rocket.jpg",
+                      "size":  86426,
+                      "sha256":  "3A17D42899F5FC6C4258B3693DFB48B5F8BD8523FCDE80B12A381F910454C105",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/ammo--s13-rocket.jpg"
+                  },
+                  {
+                      "category":  "AMMO",
+                      "title":  "T55 100MM ROUND",
+                      "name":  "ammo--t55-100mm-round.jpg",
+                      "size":  61891,
+                      "sha256":  "874500D9AAADAC1382D1905A5F95BFD45F50A76DDDC84F90960E6805FBF03BF5",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/ammo--t55-100mm-round.jpg"
+                  },
+                  {
+                      "category":  "AMMO",
+                      "title":  "T72 SABOT",
+                      "name":  "ammo--t72-sabot.jpg",
+                      "size":  64609,
+                      "sha256":  "C38DA1C0045EBCF4454B5614C072708AD2436054A80C76EE7E6E6BB95F98BA4D",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/ammo--t72-sabot.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "AK47- GP25",
+                      "name":  "armes-legeres--ak47-gp25.jpg",
+                      "size":  21190,
+                      "sha256":  "266D23B6787CA238D5AB96C23134DF1F75F1AE76F7686B01AC7B7A80D85AD006",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--ak47-gp25.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "FAMAS",
+                      "name":  "armes-legeres--famas.jpg",
+                      "size":  19592,
+                      "sha256":  "BE9E07757F7D905E40EAFA9501D381B05AA8A1149FC8F1159B4196D19F0FDB19",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--famas.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "G36C",
+                      "name":  "armes-legeres--g36c.jpg",
+                      "size":  22933,
+                      "sha256":  "01C5A8AABE79598B756537AA0240B29BED9FE6764B37334EC6ED200E1A21F5A2",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--g36c.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "GROZA",
+                      "name":  "armes-legeres--groza.jpg",
+                      "size":  18435,
+                      "sha256":  "3265D6C32EE9273BB22FFEFA1E0BD8163440DAF674F357DEE3916C472B3F7E6F",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--groza.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "LAHTI L39",
+                      "name":  "armes-legeres--lahti-l39.jpg",
+                      "size":  20423,
+                      "sha256":  "4163EFF5F45DEB2B0BEF1AB62BD4DA8362AC782676F131D3A270F84F9AA77318",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--lahti-l39.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "MINIGUN",
+                      "name":  "armes-legeres--minigun.jpg",
+                      "size":  16455,
+                      "sha256":  "800E4097F1104CF29043D607E57607C06CAB86B7213432BD800A79A834F2BB78",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--minigun.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "MP40",
+                      "name":  "armes-legeres--mp40.jpg",
+                      "size":  17599,
+                      "sha256":  "09B60B63175DD6916CE789A7B4CF0533E8EBF5D3B384B2D7B7DB9DDFE40338C9",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--mp40.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "PANZERFAUST 60",
+                      "name":  "armes-legeres--panzerfaust-60.jpg",
+                      "size":  19400,
+                      "sha256":  "FDAAFEAAAEF4BEF349C6F652F7005BF523368F7B83E61C299C36920E6346517D",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--panzerfaust-60.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "PKP",
+                      "name":  "armes-legeres--pkp.jpg",
+                      "size":  16242,
+                      "sha256":  "F1E17776FBB5B86D9D2E6E4EE8D7FA215BDF8CA5EE3C94E8A67F44AAE2E74F3A",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--pkp.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "PP19-BIZON",
+                      "name":  "armes-legeres--pp19-bizon.jpg",
+                      "size":  23642,
+                      "sha256":  "9561F61DE204D5C8874CA54D49FE8E354EEC666AE3363BF67D25CF0DDCB69C09",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--pp19-bizon.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "SAIGA 12",
+                      "name":  "armes-legeres--saiga-12.jpg",
+                      "size":  16533,
+                      "sha256":  "6DF1E1A13A795D88E6815A47EFBFF70E2DC2ADECE7921B2C7DCE4264ABA4378C",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--saiga-12.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "SCORPION EV3",
+                      "name":  "armes-legeres--scorpion-ev3.jpg",
+                      "size":  19905,
+                      "sha256":  "D3510EA37AFF397AD10897AE4629BB7759BD58173789C0B38640D914D38EF840",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--scorpion-ev3.jpg"
+                  },
+                  {
+                      "category":  "ARMES LEGERES",
+                      "title":  "STG44",
+                      "name":  "armes-legeres--stg44.jpg",
+                      "size":  16448,
+                      "sha256":  "675ADCEB93B03E24DF06F1EBD141D25D35B5766254B9BAB1960692A328B62691",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/armes-legeres--stg44.jpg"
+                  },
+                  {
+                      "category":  "HÉLICOS",
+                      "title":  "GAZELLE",
+                      "name":  "helicos--gazelle.jpg",
+                      "size":  184386,
+                      "sha256":  "969EF9B55DCA5C4C8A41EBEA4A971E106D7372602EDE03982BE9592356159A8D",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/helicos--gazelle.jpg"
+                  },
+                  {
+                      "category":  "HÉLICOS",
+                      "title":  "ME262",
+                      "name":  "helicos--me262.jpg",
+                      "size":  125682,
+                      "sha256":  "45F52388DE27961228513BE4187B862B111CD8A9AB0CD85AEEF24CB489C73919",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/helicos--me262.jpg"
+                  },
+                  {
+                      "category":  "HÉLICOS",
+                      "title":  "MH6",
+                      "name":  "helicos--mh6.jpg",
+                      "size":  316875,
+                      "sha256":  "760D4ECD7C73FE275A69519EDC1F3C400A2A995DBCA1D82BB533EA1F3019EAF4",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/helicos--mh6.jpg"
+                  },
+                  {
+                      "category":  "HÉLICOS",
+                      "title":  "MI28 HAVOC",
+                      "name":  "helicos--mi28-havoc.jpg",
+                      "size":  239431,
+                      "sha256":  "813A3B3E4FDE61004597D927D99C51046A62F15663F037F179FCBB0642BBC13E",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/helicos--mi28-havoc.jpg"
+                  },
+                  {
+                      "category":  "HÉLICOS",
+                      "title":  "MI8",
+                      "name":  "helicos--mi8.jpg",
+                      "size":  256284,
+                      "sha256":  "2FFD1FCC8250C23958C7B7F1D294036082BAFF13C447D3BA0C50142E394AAD2A",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/helicos--mi8.jpg"
+                  },
+                  {
+                      "category":  "HÉLICOS",
+                      "title":  "UH1",
+                      "name":  "helicos--uh1.jpg",
+                      "size":  171573,
+                      "sha256":  "EDCD664D6F9DA55A7D465A56660BFD1B948465FEB8B91501AF869991C7DB7557",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/helicos--uh1.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "AMMOBOX",
+                      "name":  "misc--ammobox.jpg",
+                      "size":  14264,
+                      "sha256":  "2718C2715056E6DAB532D05700473B2898E1330211E4B63CFDB98178A3347E22",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--ammobox.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "AMMOCRATE",
+                      "name":  "misc--ammocrate.jpg",
+                      "size":  17436,
+                      "sha256":  "E86559357A6BB52BEAE257AE2FA6076227854A38E57383B6B0AEE37DA6883791",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--ammocrate.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "EOD SUIT",
+                      "name":  "misc--eod-suit.jpg",
+                      "size":  52721,
+                      "sha256":  "C6F0F8554C8B8CCB0A7649F97F86EC0833E46F10771FB4741DF57A3B64BAD562",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--eod-suit.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "GASOLINE TANK",
+                      "name":  "misc--gasoline-tank.jpg",
+                      "size":  243337,
+                      "sha256":  "8FA3F92896D9C0E6D38C6ED61A0F59D0A417A33F58999C4128FD1E67DAD8CFCF",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--gasoline-tank.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "SCOUT DRONE",
+                      "name":  "misc--scout-drone.jpg",
+                      "size":  15425,
+                      "sha256":  "CEED797363AE7D6894171FFB02D2486E36049460FD9AB0D5B7F6E78F82C417B7",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--scout-drone.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "SPETSNAZ SUIT",
+                      "name":  "misc--spetsnaz-suit.jpg",
+                      "size":  19454,
+                      "sha256":  "CB83B5C353F3317F0846AEC81692010634609E57746052ED072A86F958311582",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--spetsnaz-suit.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "TANK REPAIR KIT",
+                      "name":  "misc--tank-repair-kit.jpg",
+                      "size":  18120,
+                      "sha256":  "2B5385CB3009C8345A882DF0DF77CCBA56DFB530047D17F7B1BAA83852178B98",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--tank-repair-kit.jpg"
+                  },
+                  {
+                      "category":  "MISC",
+                      "title":  "WATERPUMP",
+                      "name":  "misc--waterpump.jpg",
+                      "size":  65181,
+                      "sha256":  "B42B22DEB587F9E9AD0885849530D5FFE038643CB037F989795A7F6C4DF204F8",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/misc--waterpump.jpg"
+                  },
+                  {
+                      "category":  "TANKS",
+                      "title":  "BMP2",
+                      "name":  "tanks--bmp2.jpg",
+                      "size":  290100,
+                      "sha256":  "B481ED1019CE30AFD2F5619DCE02359033C7F6C0E7A438DD6DBDFF6D61719DBE",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/tanks--bmp2.jpg"
+                  },
+                  {
+                      "category":  "TANKS",
+                      "title":  "T55",
+                      "name":  "tanks--t55.jpg",
+                      "size":  269551,
+                      "sha256":  "65AE987AC906CD531CE37B0F0C8249A6F1C0418B034C69633536901A77954046",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/tanks--t55.jpg"
+                  },
+                  {
+                      "category":  "TANKS",
+                      "title":  "T72",
+                      "name":  "tanks--t72.jpg",
+                      "size":  194748,
+                      "sha256":  "4762FF667B9F931C9BCB4AD8E7E73F845E82B31F5926D71CC06B257AF9DEC87C",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/tanks--t72.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "GAS-2330-TIGR 1",
+                      "name":  "vehicules-legers--gas-2330-tigr-1.jpg",
+                      "size":  206012,
+                      "sha256":  "516D8E6860AF6D2CDD58F98C5ED7E4A3C93A6B570C058E39E0FE54DBA058C335",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--gas-2330-tigr-1.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "GAS-2330-TIGR 2",
+                      "name":  "vehicules-legers--gas-2330-tigr-2.jpg",
+                      "size":  154403,
+                      "sha256":  "104A0C578F14D46FD8FF42D3664AD25362B279D263EC9D82A7BC467B5536440C",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--gas-2330-tigr-2.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "HUMVEE UKR",
+                      "name":  "vehicules-legers--humvee-ukr.jpg",
+                      "size":  328307,
+                      "sha256":  "BD6E89C553AC6C2D4BBDCA58E85FF83D0D1768FF7413E9D79F383567948A89B8",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--humvee-ukr.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "HUMVEE",
+                      "name":  "vehicules-legers--humvee.jpg",
+                      "size":  202340,
+                      "sha256":  "76B947611A6B00B3F75AEF2F5DF95F165C2B2BDD1920F7E93909ED6575E0E11B",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--humvee.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "IVECO",
+                      "name":  "vehicules-legers--iveco.jpg",
+                      "size":  233789,
+                      "sha256":  "9BA9696F670A3457ED70D1EFBE3BC5927E84F6461131694185A6D9CDE40297E5",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--iveco.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "KIA CARNIVAL",
+                      "name":  "vehicules-legers--kia-carnival.jpg",
+                      "size":  273660,
+                      "sha256":  "6A80A9379179082216D023BD3768E1856D536CCE4F0E6C31BE4670D84F9024EF",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--kia-carnival.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "KUBEL181",
+                      "name":  "vehicules-legers--kubel181.jpg",
+                      "size":  244641,
+                      "sha256":  "714E62290BE0CC1D2FC4F578CE3F2D1ED4DB32E95D610A711EBE557EDE2DE633",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--kubel181.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "M978",
+                      "name":  "vehicules-legers--m978.jpg",
+                      "size":  270043,
+                      "sha256":  "1FF7290D2418686F10646C6E40F6CDABFCF2D26274B99B8D55F245EF16BC22E1",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--m978.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "URAL TRUCK",
+                      "name":  "vehicules-legers--ural-truck.jpg",
+                      "size":  184561,
+                      "sha256":  "CAF91C2B9AC71F5F7EE81F69E44C47420594DCDCFC5E720F7F41BB9EE7F58AF3",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--ural-truck.jpg"
+                  },
+                  {
+                      "category":  "VEHICULES LEGERS",
+                      "title":  "ZIL TRUCK",
+                      "name":  "vehicules-legers--zil-truck.jpg",
+                      "size":  210444,
+                      "sha256":  "C16446A8E47A3E1F046103EA0724B55CA3614BF394D5DAB2867560975F715210",
+                      "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/vehicules-legers--zil-truck.jpg"
+                  }
+              ],
+    "story":  {
+                  "name":  "histoire-zeddead.html",
+                  "size":  1178241,
+                  "sha256":  "8871444588CFC53078E362C4359ED03024B03B5E99534BD054A1CBD112E2C7CA",
+                  "url":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/galerie/histoire-zeddead.html"
+              }
+}
