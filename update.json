@@ -1,9 +1,9 @@
 {
-    "version":  "2.0.1",
-    "downloadUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.1/ZedsDeadLauncher-2.0.1-app.zip",
-    "sha256":  "B12E5D4473E6E2552FEE197CF5F9AE9BFF7ED12D69496626F3CF0BC2A4D82FCC",
-    "exeUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.1/ZedsDeadLauncher-2.0.1.exe",
-    "exeSha256":  "47AFF973BE8760C105B32219E7B81CF7BA553B7687B2658428BC54391E0ACE6D",
-    "notes":  "Nouvelle adresse du serveur (147.79.21.96:7002), statut via Steam, correctif d\u0027installation complète (\u003e 2 Go), enveloppe .exe sans PowerShell caché.",
-    "published":  "2026-12-03T19:01:58Z"
+    "version":  "2.0.8",
+    "downloadUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.8/ZedsDeadLauncher-2.0.8-app.zip",
+    "sha256":  "CCE45DF66A355980694DF2EED2F070FA67F5883B4760E6A443EAE6619B1D0F7D",
+    "exeUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.8/ZedsDeadLauncher-2.0.8.exe",
+    "exeSha256":  "74B1C70958DDA4F5398998B3FC1839BD05298B1A43FD143B8BF72CA8293E31AA",
+    "notes":  "Nouvelle adresse du serveur : 94.249.246.146:7002. Nouveau design, galerie photos des mods, histoire du serveur à télécharger, statut du serveur en direct. / New server address, new design, mod gallery, server story, live server status.",
+    "published":  "2026-12-22T13:24:15Z"
 }
