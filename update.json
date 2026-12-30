@@ -1,9 +1,11 @@
 {
-    "version":  "2.0.8",
-    "downloadUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.8/ZedsDeadLauncher-2.0.8-app.zip",
-    "sha256":  "CCE45DF66A355980694DF2EED2F070FA67F5883B4760E6A443EAE6619B1D0F7D",
-    "exeUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.0.8/ZedsDeadLauncher-2.0.8.exe",
-    "exeSha256":  "74B1C70958DDA4F5398998B3FC1839BD05298B1A43FD143B8BF72CA8293E31AA",
-    "notes":  "Nouvelle adresse du serveur : 94.249.246.146:7002. Nouveau design, galerie photos des mods, histoire du serveur à télécharger, statut du serveur en direct. / New server address, new design, mod gallery, server story, live server status.",
-    "published":  "2026-12-22T13:24:15Z"
+    "version":  "2.2.0",
+    "downloadUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.2.0/ZedsDeadLauncher-2.2.0-app.zip",
+    "sha256":  "8855DBD8B80355A54D180E4C7CEA5BE548EE8830EACE1D51E62D11271E786BC5",
+    "exeUrl":  "https://github.com/lacrampe09/zeddead-launcher-updates/releases/download/v2.2.0/ZedsDeadLauncher-2.2.0.exe",
+    "exeSha256":  "22B5051D34164A85FD15FFAFAE281C6440D2376C2BB9C487174FCC887279C367",
+    "notes":  "Mises à jour signées, 8 langues, choix DirectX, proposition de vote. / Signed updates, 8 languages, DirectX choice, vote reminder.",
+    "published":  "2026-12-30T09:38:15Z",
+    "signed":  "ew0KICAgICJ2ZXJzaW9uIjogICIyLjIuMCIsDQogICAgImRvd25sb2FkVXJsIjogICJodHRwczovL2dpdGh1Yi5jb20vbGFjcmFtcGUwOS96ZWRkZWFkLWxhdW5jaGVyLXVwZGF0ZXMvcmVsZWFzZXMvZG93bmxvYWQvdjIuMi4wL1plZHNEZWFkTGF1bmNoZXItMi4yLjAtYXBwLnppcCIsDQogICAgInNoYTI1NiI6ICAiODg1NURCRDhCODAzNTVBNTREMTgwRTRDN0NFQTVCRTU0OEVFODgzMEVBQ0UxRDUxRTYyRDExMjcxRTc4NkJDNSIsDQogICAgImV4ZVVybCI6ICAiaHR0cHM6Ly9naXRodWIuY29tL2xhY3JhbXBlMDkvemVkZGVhZC1sYXVuY2hlci11cGRhdGVzL3JlbGVhc2VzL2Rvd25sb2FkL3YyLjIuMC9aZWRzRGVhZExhdW5jaGVyLTIuMi4wLmV4ZSIsDQogICAgImV4ZVNoYTI1NiI6ICAiMjJCNTA1MUQzNDE2NEE4NUZEMTVGRkFGQUUyODFDNjQ0MEQyMzc2QzJCQjlDNDg3MTc0RkNDODg3Mjc5QzM2NyIsDQogICAgIm5vdGVzIjogICJNaXNlcyDDoCBqb3VyIHNpZ27DqWVzLCA4IGxhbmd1ZXMsIGNob2l4IERpcmVjdFgsIHByb3Bvc2l0aW9uIGRlIHZvdGUuIC8gU2lnbmVkIHVwZGF0ZXMsIDggbGFuZ3VhZ2VzLCBEaXJlY3RYIGNob2ljZSwgdm90ZSByZW1pbmRlci4iLA0KICAgICJwdWJsaXNoZWQiOiAgIjIwMjYtMTItMzBUMDk6Mzg6MTVaIg0KfQ==",
+    "signature":  "T1tvEawXeu43XqbbDeqNGIQrnHQxh3mUUh/GBrzeGRltEM1j7OeL9NINIqdBZBwBatIytIr8X9IRl0ogXEq4MHKjUnxu1HugymPAyKwowDQ03iodptFA8QG2SI8u4WWTnoHfyIfdDJVMyowokQnwbcfyhA7YWyoisFmHSrridWla4s0/Up0ZFmsKNOH8BzMYm/lZppBhsZXditCInUHXC3NruyxqMmrrxXieNzLPhbeaCqNFpZG70kajn80e3IK5Cu7M2/pWF7ERLqtuc2me/zGCnJ2ilaqQLmRzg4CJK/0WXwKqCpQY9jPxm6x7adL9HSB1Wx0Y0g6UTZXpspqMARuHJQZwGoYEeM/rq6zp6fOK56ATcVP3h578N+tl9MF15UqhDfK7AOoQU2mvMeIOcQLUkuAWA1xZMxP4s5Ru+/tMsLREVOJYNMmfk2vWduxCciOUFe8mi3VAiUi9vFZMs1W5aWMFmuxJ9IpG/U7YaNmXGMqizL4OsGM37CjXFbHG"
 }
